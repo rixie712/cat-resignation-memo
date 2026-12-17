@@ -1,4 +1,4 @@
-"""Cat resignation letter, first draft to exactly 25 words.
+"""Cat resignation letter, revised to exactly 25 words.
 
 Formal memo tone, three grievances every cat owner recognises:
 late breakfast, the lying red dot, and the downgraded lap.
